@@ -5,9 +5,5 @@ Student ID: EX-303
 
 
 
-Task 4:
-
-Task 1-2-3 are completed.
-
-GIT
+Status: 30.03.2026
 
