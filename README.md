@@ -3,11 +3,4 @@
 Name: Abildos Yeldos  
 Student ID: EX-303
 
-
-
-Task 4:
-
-Task 1-2-3 are completed.
-
-GIT
-
+Status: 29.03.2026
