@@ -77,17 +77,23 @@ A person intending to purchase a product at an auction..
 ---
 
 <a id="uc2"></a>
-### UC2: ...
+### UC2: Bidding on a product at an auction
 
-**Actors:** [Seller](#ac1), [Buyer](#ac2), ...
+**Actors:** [Buyer](#ac2)
 
 **Main scenario:**
-1. ...
+1. [Buyer](#ac2) selects a product in auction.
+2. System shows current highest bid.
+3. [Buyer](#ac2) submits a bid.
+4. System checks that bid is higher by at least EUR 1.00 ([BR1](#br1)).
+5. System updates current highest bid.
+6. System records the Buyer as current leader.
 
-**Alternative scenarios:** 
+**Alternative scenarios:**
 
-1.A. ...
-* 4.A.1. ...
+4.A. Bid is too low.
+* 4.A.1. System rejects bid.
+* 4.A.2. Return to step 3.
 
 ---
 
@@ -120,6 +126,5 @@ Auction is won by [Buyer](#ac2) who submitted the highest bid before the end of 
 | Use case                                  | Auction | Product | ... |
 | ----------------------------------------- | ------- | ------- | --- |
 | UC1: Offering a product at an auction     |    C    |    C    | ... |
-| ???                                       |   ...   |   ...   | ... |
-
+| UC2: Bidding on a product at an auction | U | - | ... |
 
