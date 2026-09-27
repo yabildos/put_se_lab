@@ -2,5 +2,19 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "automerge": false,
+  "prConcurrentLimit": 3,
+  "hostRules": [
+    {
+      "matchHost": "repo.maven.apache.org",
+      "concurrentRequestLimit": 1,
+      "maxRequestsPerSecond": 1
+    },
+    {
+      "matchHost": "repo1.maven.org",
+      "concurrentRequestLimit": 1,
+      "maxRequestsPerSecond": 1
+    }
   ]
 }
