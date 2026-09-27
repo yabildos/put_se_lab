@@ -1,0 +1,2 @@
+# Maven descriptors use LF on all platforms for Renovate compatibility.
+**/pom.xml text eol=lf
